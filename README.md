@@ -56,14 +56,14 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/aymanmali/quackboard">QuackBoard</a></h3>
-      <p><sub><b>AI-Powered Tableau-Style BI &amp; In-Browser OLAP Platform · DuckDB-Wasm, Vercel AI SDK &amp; Next.js 15</b></sub></p>
-      <p>Zero-setup, source-available Business Intelligence platform for instant in-browser file analytics, AI-assisted chart &amp; dashboard generation, and live read-only SQL dashboards.</p>
+      <p><sub><b>Agentic AI BI &amp; In-Browser OLAP Platform (<code>v0.3.0</code>) · DuckDB-Wasm, Vercel AI SDK &amp; Next.js 15</b></sub></p>
+      <p>Zero-setup, source-available Business Intelligence platform featuring an autonomous multi-step AI Data Analyst, in-browser DuckDB-Wasm analytics, and live SQL dashboards.</p>
       <ul>
-        <li><b>AI Analytics Suite (<code>v0.2.0</code>):</b> Multi-provider Vercel AI SDK (Gemini, OpenAI, Anthropic BYOK + zero-key local fallback) powering <b>Ask-to-Chart</b>, <b>1-Click AI Auto-Dashboard</b>, <b>AI Executive Insights</b>, and <b>AI SQL Copilot</b> with one-click error repair.</li>
-        <li><b>Hybrid Query Engine:</b> In-browser DuckDB-Wasm Web Worker over CSV, Parquet, Excel, and JSON files plus AES-256-GCM encrypted PostgreSQL &amp; MySQL connections.</li>
+        <li><b>Autonomous ReAct AI Analyst (<code>/agent</code>):</b> Multi-step tool-calling loop (<code>inspect_schema</code>, <code>profile_column</code>, <code>run_sql_query</code>, <code>analyze_variance</code>, <code>create_chart</code>, <code>create_dashboard</code>) with automatic SQL self-repair, Human-in-the-Loop write approvals, live trace UI, and Vitest agent evals.</li>
+        <li><b>AI Analytics Suite &amp; Hybrid Engine:</b> Multi-provider Vercel AI SDK (Gemini, OpenAI, Anthropic BYOK + zero-key fallback) for Ask-to-Chart, Auto-Dashboard, Executive Insights, and SQL Copilot over DuckDB-Wasm (CSV/Parquet/Excel/JSON) and AES-256-GCM encrypted PostgreSQL/MySQL.</li>
         <li><b>Visual Chart Studio &amp; Dashboards:</b> Drag-and-drop Dimension &amp; Measure shelves across 9 Apache ECharts visual types, click-to-cross-filter grid layouts, SQL Lab, and portable <code>.quackboard.json</code> export.</li>
       </ul>
-      <p><code>TypeScript</code> · <code>Vercel AI SDK</code> · <code>DuckDB-Wasm</code> · <code>Next.js 15</code> · <code>Apache ECharts</code> · <code>PostgreSQL</code></p>
+      <p><code>TypeScript</code> · <code>Agentic AI</code> · <code>Vercel AI SDK</code> · <code>DuckDB-Wasm</code> · <code>Next.js 15</code> · <code>Apache ECharts</code> · <code>Vitest Evals</code></p>
       <p>
         <a href="https://quackboard-rosy.vercel.app"><img src="https://img.shields.io/badge/Live_Demo_↗-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo"/></a>
         &nbsp;
