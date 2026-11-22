@@ -53,25 +53,23 @@
 ## Featured Projects
 
 <table>
- </tr>
-    </td>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/aymanmali/quackboard">QuackBoard</a></h3>
-      <p><sub><b>Open-Source Tableau-Style BI &amp; In-Browser OLAP Platform · DuckDB-Wasm &amp; Next.js 15</b></sub></p>
-      <p>Zero-setup Business Intelligence web application for instant local file analytics in the browser and live read-only SQL dashboards.</p>
+      <p><sub><b>AI-Powered Tableau-Style BI &amp; In-Browser OLAP Platform · DuckDB-Wasm, Vercel AI SDK &amp; Next.js 15</b></sub></p>
+      <p>Zero-setup, source-available Business Intelligence platform for instant in-browser file analytics, AI-assisted chart &amp; dashboard generation, and live read-only SQL dashboards.</p>
       <ul>
+        <li><b>AI Analytics Suite (<code>v0.2.0</code>):</b> Multi-provider Vercel AI SDK (Gemini, OpenAI, Anthropic BYOK + zero-key local fallback) powering <b>Ask-to-Chart</b>, <b>1-Click AI Auto-Dashboard</b>, <b>AI Executive Insights</b>, and <b>AI SQL Copilot</b> with one-click error repair.</li>
         <li><b>Hybrid Query Engine:</b> In-browser DuckDB-Wasm Web Worker over CSV, Parquet, Excel, and JSON files plus AES-256-GCM encrypted PostgreSQL &amp; MySQL connections.</li>
-        <li><b>Visual Chart Studio:</b> Drag-and-drop Dimension &amp; Measure shelves compiling to dialect-aware SQL across 9 Apache ECharts visualization types and an ad-hoc SQL Lab.</li>
-        <li><b>Interactive Dashboards:</b> Drag-and-resize grid layouts, global filters, click-to-cross-filter across charts, portable <code>.quackboard.json</code> export, and IndexedDB persistence.</li>
+        <li><b>Visual Chart Studio &amp; Dashboards:</b> Drag-and-drop Dimension &amp; Measure shelves across 9 Apache ECharts visual types, click-to-cross-filter grid layouts, SQL Lab, and portable <code>.quackboard.json</code> export.</li>
       </ul>
-      <p><code>TypeScript</code> · <code>DuckDB-Wasm</code> · <code>Next.js 15</code> · <code>Apache ECharts</code> · <code>PostgreSQL</code></p>
+      <p><code>TypeScript</code> · <code>Vercel AI SDK</code> · <code>DuckDB-Wasm</code> · <code>Next.js 15</code> · <code>Apache ECharts</code> · <code>PostgreSQL</code></p>
       <p>
         <a href="https://quackboard-rosy.vercel.app"><img src="https://img.shields.io/badge/Live_Demo_↗-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo"/></a>
         &nbsp;
         <a href="https://github.com/aymanmali/quackboard"><img src="https://img.shields.io/badge/Repository_↗-18181B?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
       </p>
-    </td>  
-</td>
+    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/aymanmali/velora-scout">VeloraScout</a></h3>
       <p><sub><b>Multi-Brand Fashion, Cosmetics &amp; Beauty Deal Meta-Search Engine · Next.js 15 &amp; Pluggable Affiliate Feeds</b></sub></p>
@@ -88,8 +86,7 @@
         <a href="https://github.com/aymanmali/velora-scout"><img src="https://img.shields.io/badge/Repository_↗-18181B?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
       </p>
     </td>
-  
-   
+  </tr>
 </table>
 
 ---
