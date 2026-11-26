@@ -87,6 +87,24 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/aymanmali/parkvektor-private-de">ParkVektor Private DE</a></h3>
+      <p><sub><b>Barrierless ANPR Private Parking &amp; Ticketing Platform for Germany · Edge AI, FastAPI &amp; Next.js 15</b></sub></p>
+      <p>Standalone DSGVO Privacy-by-Design reference MVP for ticketless private parking management in Germany (<code>BGB</code>, <code>DSGVO</code>, <code>§ 147 AO</code>, <code>§ 39 StVG</code>).</p>
+      <ul>
+        <li><b>Hybrid ANPR &amp; Edge AI Capture:</b> Python Edge AI pipeline (RTSP/ONVIF ingest, ONNX/YOLO detection, multi-frame OCR voting, German <code>FE-Schrift</code> normalization, in-RAM DSGVO face/windshield blurring, offline SQLite WAL sync) plus signed webhooks for Axis, Adaptive Recognition, and Hikvision cameras.</li>
+        <li><b>German Tariffs, Billing &amp; DSGVO Auto-Purge:</b> Weekday/weekend &amp; grace-window tariffs, Stripe &amp; Mock payment adapters generating sequential German <code>19% MwSt.</code> PDF invoices, and automated PII purging with decoupled <code>§ 147 AO</code> tax vouchers and zero-PII audit logs.</li>
+        <li><b>6 Bilingual DE/EN Portals &amp; Browser Sandbox:</b> Next.js 15 portals for Driver QR Checkout (<code>/de/pay</code>), German QWERTZ Kiosk (<code>/de/kiosk</code>), AutoPay Wallet (<code>/de/autopay</code>), Tenant Validation (<code>/de/validate</code>), Dispute Portal (<code>/de/dispute</code>), and Operator Admin with live camera simulation (<code>/de/admin</code>).</li>
+      </ul>
+      <p><code>Python</code> · <code>FastAPI</code> · <code>ONNX Runtime</code> · <code>YOLOv8</code> · <code>OCR</code> · <code>Next.js 15</code> · <code>TypeScript</code> · <code>PostgreSQL</code> · <code>Docker</code></p>
+      <p>
+        <a href="https://parkvektor-private-de.vercel.app"><img src="https://img.shields.io/badge/Live_Demo_↗-10B981?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo"/></a>
+        &nbsp;
+        <a href="https://github.com/aymanmali/parkvektor-private-de"><img src="https://img.shields.io/badge/Repository_↗-18181B?style=flat-square&logo=github&logoColor=white" alt="Repository"/></a>
+      </p>
+    </td>
+  </tr>
 </table>
 
 ---
